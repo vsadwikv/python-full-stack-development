@@ -1,4 +1,3 @@
-
 # Day 01 – SQL Learning | Database Fundamentals and DDL
 
 **Date:** 16 December 2026
