@@ -1,4 +1,3 @@
-
 # SmartCare – Clinic & Lab Management System
 
 ## Project Overview
@@ -24,13 +23,13 @@ The project aims to organise information related to patients, doctors, appointme
 
 | Folder                  | Purpose                               |
 | ----------------------- | ------------------------------------- |
-| `1_DataBase_Setup`    | Database creation                     |
-| `2_Table_Creation`    | Creating database tables              |
-| `3_Data_Manipulation` | Insert, update, and delete operations |
-| `4_Data_Retrieval`    | Basic and advanced queries            |
-| `5_Practice`          | Class and self-practice exercises     |
-| `6_Learning`          | Daily learning notes                  |
-| `7_Screenshots`       | Practical screenshots                 |
+| `1_dataBase_setup`    | Database creation                     |
+| `2_table_creation`    | Creating database tables              |
+| `3_data_manipulation` | Insert, update, and delete operations |
+| `4_data_retrieval`    | Basic and advanced queries            |
+| `5_practice`          | Class and self-practice exercises     |
+| `6_learning`          | Daily learning notes                  |
+| `7_screenshots`       | Practical screenshots                 |
 
 ## Current Progress
 

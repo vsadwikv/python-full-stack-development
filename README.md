@@ -1,4 +1,3 @@
-
 # Python Full Stack Development
 
 This repository documents my 150-day journey of learning Python Full Stack Development through structured learning, practical exercises, and real-world projects.
@@ -27,15 +26,15 @@ A SQL-based practice project focused on managing clinic and diagnostic centre op
 
 ```text
 Python_Full_Stack_Development/
-├── SQL/
+├── sql/
 │   └── SmartCare/
-│       ├── 1_DataBase_Setup/
-│       ├── 2_Table_Creation/
-│       ├── 3_Data_Manipulation/
-│       ├── 4_Data_Retrieval/
-│       ├── 5_Practice/
-│       ├── 6_Learning/
-│       └── 7_Screenshots/
+│       ├── 1_dataBase_setup/
+│       ├── 2_table_creation/
+│       ├── 3_data_manipulation/
+│       ├── 4_data_retrieval/
+│       ├── 5_practice/
+│       ├── 6_learning/
+│       └── 7_screenshots/
 ├── README.md
 └── .gitignore
 ```
