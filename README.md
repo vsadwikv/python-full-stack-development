@@ -1,44 +1,32 @@
 # Python Full Stack Development
 
-This repository documents my 150-day journey of learning Python Full Stack Development through structured learning, practical exercises, and real-world projects.
+This repository documents my learning journey through Python full-stack development.
 
-## Learning Areas
+## Branches
 
-- Python Programming
-- SQL and Database Management
-- HTML and CSS
-- JavaScript
-- React
-- FastAPI
-- REST API Development
-- Generative AI and Agentic AI
+- `main` is intended for general learning materials, practice work, screenshots, and aptitude resources.
+- `project/smartcare` contains the SmartCare project under `projects/SmartCare/`.
+
+The SmartCare project is currently a SQL learning project. Frontend, backend, and deployment directories are scaffolding only; no application technology stack has been selected.
+
+## Learning areas
+
+- Aptitude
+- Python
+- SQL
+- HTML, CSS, JavaScript, and React
+- Backend and API development
+- Generative AI and agentic AI
 - Git and GitHub
 
-## Projects
-
-### SmartCare – Clinic & Lab Management System
-
-A SQL-based practice project focused on managing clinic and diagnostic centre operations.
-
-**Current progress:** Database setup and initial table creation.
-
-## Repository Structure
+## Repository layout on `main`
 
 ```text
-Python_Full_Stack_Development/
-├── sql/
-│   └── SmartCare/
-│       ├── 1_dataBase_setup/
-│       ├── 2_table_creation/
-│       ├── 3_data_manipulation/
-│       ├── 4_data_retrieval/
-│       ├── 5_practice/
-│       ├── 6_learning/
-│       └── 7_screenshots/
-├── README.md
-└── .gitignore
+aptitude/
+python/
+sql/
+README.md
+.gitignore
 ```
 
-## Goal
-
-To strengthen my development skills by learning concepts, writing code, building projects, documenting progress, and sharing practical implementations.
+Learning notes and exercises are organized by topic and day inside the relevant language folders.
