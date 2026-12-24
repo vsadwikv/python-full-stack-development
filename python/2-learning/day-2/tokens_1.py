@@ -42,7 +42,7 @@ c = 1
 a,b,c = b,a, b
 print(a)
 print(b)
-
+print(c)
 # Identifiers --> Names given to variables, functions, classes, modules....
 # They also follow the rules of variables...
 # Every Variables are Identifies but not all the Identifiers Are Variables.
