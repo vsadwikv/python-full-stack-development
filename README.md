@@ -7,9 +7,6 @@ This repository is my public, day-to-day learning space for Python full-stack de
 - Aptitude
 - Python
 - SQL
-- HTML, CSS, JavaScript, and React
-- Backend and API development
-- Generative AI and agentic AI
 - Git and GitHub
 
 ## Structure on `main`
@@ -28,4 +25,4 @@ README.md
 .gitignore
 ```
 
-Learning notes and exercises are organized by topic and day. SmartCare project work is kept on the separate `project/smartcare` branch; branches in this public repository are visible to the public.
+Learning notes and exercises are organized by topic and day. SmartCare project work is kept on the separate `project/smartcare` branch.
