@@ -1,28 +1,18 @@
-# Python Full Stack Development – Learning Journey
+# Python Full Stack Development
 
-This repository is my public, day-to-day learning space for Python full-stack development. The `main` branch is for general learning notes, practice work, screenshots, and aptitude resources.
+Welcome to my learning journey!
 
-## Learning areas
+I'm a beginner exploring Python Full Stack Development. I created this repository to keep track of what I learn, practise coding, try new things, and improve my skills every day.
+
+## What I'm Learning
 
 - Aptitude
-- Python
+- Python Programming
 - SQL
 - Git and GitHub
 
-## Structure on `main`
+## My Goal
 
-```text
-aptitude/
-python/
-├── 1-practise/
-├── 2-learning/
-└── 3-screenshots/
-sql/
-├── 1-practice/
-├── 2-learning/
-└── 3-screenshots/
-README.md
-.gitignore
-```
+To learn by doing, practise regularly, build my problem-solving skills, and gradually work towards building real-world projects.
 
-Learning notes and exercises are organized by topic and day. SmartCare project work is kept on the separate `project/smartcare` branch.
+I'll keep updating this repository as I learn and discover something new every day.
