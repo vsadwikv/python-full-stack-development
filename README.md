@@ -11,10 +11,10 @@ The SmartCare project is currently a SQL learning project. Frontend, backend, an
 
 ## Learning areas
 
-- Aptitude
 - Python
 - SQL
 - HTML, CSS, JavaScript, and React
+- FastAPI
 - Backend and API development
 - Generative AI and agentic AI
 - Git and GitHub
