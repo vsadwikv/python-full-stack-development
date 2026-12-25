@@ -11,7 +11,7 @@ age = 18
 print(age)
 print(type(age))
 
-# flaot --> which contain some decimal in a number for exampel real world scenarios we have mesurements, for temperature, for
+# float --> which contain some decimal in a number for exampel real world scenarios we have mesurements, for temperature, for
 
 weight = 55.5
 litres = 23.4
@@ -45,10 +45,11 @@ print(type(True))
 # Every built in datatype is a built in function.
 
 # For Integer
-number = 10
-print(number)
-print(int(number))
-print(type(int(number)))
+decimal_number = 10.32
+print(decimal_number)
+print(int(decimal_number))
+print(type(int(decimal_number)))
+number = int(decimal_number)
 decimal = float(number)
 print(decimal)
 print(type(int(decimal)))
@@ -59,3 +60,37 @@ isvalid = bool(iscomplex)
 print(isvalid)
 print(type(isvalid))
 print(type(complex(decimal)))
+
+# For Float
+integer_number = 55
+print(float(integer_number))
+print(type(float(integer_number)))
+number = int(integer_number)
+print(type(number))
+print(type(bool(number)), type(int(decimal_number)))
+complex_number = complex(float(integer_number))
+print(complex_number)
+print(bool(complex_number))
+print(type(bool(complex_number)))
+
+# For Complex
+decimal_number = 3.14
+e_power_notation = 1.23e-4
+complex_number = complex(decimal_number, e_power_notation)
+print(complex_number)
+number = 2.4e+2
+print(complex(int(number)))
+print(type(number))
+print(complex(bool(number))) # since bool of anything value is 1 when we type convert it into complex the result will come as 1 + 0j
+print(float(int(e_power_notation)))
+
+# For boolean
+enabled = False
+print(enabled)
+print(type(enabled))
+print(int(enabled))
+print(float(int(enabled)))
+enabled = True
+print(int(bool(enabled)))
+# int(bool(True)) = 1, int(bool(False)) = 0
+
