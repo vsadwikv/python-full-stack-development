@@ -1,87 +1,85 @@
-# Placement Preparation: Aptitude Practice
+# Placement Preparation – Aptitude Practice
 
-This repository contains the practice material used in my placement-preparation classes. It has two kinds of content:
+Welcome to my Aptitude Practice Repository!
 
-1. **Weekly class questions**: the questions discussed in class each week, with solutions.
-2. **Aptitude test papers**: full-length practice papers with answer keys and short explanations.
+This repository contains aptitude questions and practice papers that can help students prepare for campus placements and company recruitment exams.
 
-## Who is this for?
+I've organized the materials into weekly class questions and four aptitude practice sets so students can easily practice, revise, and improve their problem-solving skills.
 
-Students preparing for campus placement exams and company aptitude rounds. You can use it for self-practice, revision, or timed mock tests.
+1. Weekly Class Questions:
 
-## Repository Structure
+* Questions covered during weekly aptitude classes.
+* Solutions to help understand the concepts.
+* Useful for revision and additional practice.
 
-```
-.
-├── weekly-questions/
-│   ├── week-01/
-│   ├── week-02/
-│   └── ...
-├── aptitude-papers/
-│   ├── set-1/
-│   ├── set-2/
-│   ├── set-3/
-│   └── set-4/
-└── README.md
-```
+Aptitude Practice Papers:
 
-> Change the folder names above to match your actual repository.
+There are four aptitude practice sets in this repository. Each set contains 20 questions divided into two sections.
 
-## Contents
+| Set   | Quantitative Aptitude | Logical Reasoning | Total Questions | Time   |
+| ----- | --------------------- | ----------------- | --------------- | ------ |
+| Set 1 | 10                    | 10                | 20              | 30 min |
+| Set 2 | 10                    | 10                | 20              | 30 min |
+| Set 3 | 10                    | 10                | 20              | 30 min |
+| Set 4 | 10                    | 10                | 20              | 30 min |
 
-### Weekly Class Questions
+Each practice paper includes:
 
-- A new folder is added every week after the class.
-- Each folder has the questions discussed in class and their solutions.
-- Topics covered so far: *(update this list as you add weeks)*
-  - Week 1: *(topic)*
-  - Week 2: *(topic)*
-
-### Aptitude Papers (4 Sets)
-
-| Set | Questions | Sections | Time |
-|-----|-----------|----------|------|
-| Set 1 | 20 | Quantitative (10) + Logical Reasoning (10) | 30 min |
-| Set 2 | 20 | Quantitative (10) + Logical Reasoning (10) | 30 min |
-| Set 3 | 20 | Quantitative (10) + Logical Reasoning (10) | 30 min |
-| Set 4 | 20 | Quantitative (10) + Logical Reasoning (10) | 30 min |
-
-- No question or question model is repeated across the four sets.
-- Each question has four options with exactly one correct answer.
-- Every set comes with an answer key and a short explanation for each answer.
-
-**Marking scheme:** +1 for each correct answer, −0.25 for each wrong answer.
+* Four options for every question.
+* Only one correct answer.
+* An answer key with short explanations.
+* Different questions across all four sets.
 
 ## Topics Covered
 
-**Quantitative Aptitude:** profit and loss, simple and compound interest, time and work, pipes and cisterns, time-speed-distance, trains, boats and streams, ratio and proportion, averages, percentages, alligation, ages, probability, permutations and combinations, number system, mensuration, and algebra.
+**Quantitative Aptitude:**
 
-**Logical Reasoning:** number and letter series, coding-decoding, blood relations, direction sense, syllogisms, seating arrangements, clocks and calendars, Venn diagrams, inequalities, data sufficiency, puzzles, and analogies.
+* Percentages
+* Profit and Loss
+* Simple and Compound Interest
+* Time and Work
+* Pipes and Cisterns
+* Time, Speed and Distance
+* Trains, Boats and Streams
+* Ratio and Proportion
+* Averages
+* Probability
+* Permutations and Combinations
+* Number System
+* Algebra and Mensuration
 
-## How to Use
+**Logical Reasoning:**
 
-1. Download or clone this repository.
-2. Attempt a paper within the given time without looking at the answer key.
-3. Check your answers with the key and read the explanations for the ones you got wrong.
-4. Revise the related weekly class questions and attempt the next set.
+* Number and Letter Series
+* Coding and Decoding
+* Blood Relations
+* Direction Sense
+* Syllogisms
+* Seating Arrangements
+* Clocks and Calendars
+* Venn Diagrams
+* Puzzles
+* Analogies
+* Data Sufficiency
 
-```bash
+## Marking Scheme
+
+* Correct answer: +1 mark
+* Wrong answer: -0.25 marks
+* Unattempted question: 0 marks
+
+## How to Practice
+
+1. Choose any one of the four aptitude sets.
+2. Try solving all 20 questions within 30 minutes.
+3. Avoid checking the answers while attempting the paper.
+4. Once finished, compare your answers with the answer key.
+5. Read the explanations for questions you found difficult.
+
+## Clone the Repository
+
+To download the repository to your local system, run:
+
+```Shell
 git clone https://github.com/<your-username>/<your-repo-name>.git
 ```
-
-## Updates
-
-New weekly questions and papers are added regularly. Check the latest week folder for fresh material.
-
-## Contributing
-
-Found a mistake in a question or an answer? Please open an **Issue** or send a **Pull Request** with the correction.
-
-## Author
-
-**<Your Name>**
-<Your designation / college / contact email>
-
-## License
-
-This material is shared for educational purposes. Please give credit if you use it elsewhere.
