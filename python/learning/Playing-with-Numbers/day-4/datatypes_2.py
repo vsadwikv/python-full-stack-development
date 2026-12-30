@@ -2,7 +2,7 @@
 Numeric datatypes --> int, float, complex
 boolean --> True/False
 '''
-'''
+
 #boolean --> Validation and checking cases
 password = True
 print(type(password))
@@ -19,8 +19,7 @@ print(d)
 
 # task:
 print(12 + 1.3 + True + 5 + 3j)
-'''
-'''
+
 # int, flaot, bool, complex can perform arthematic operations
 
 print(True * 45)
@@ -43,7 +42,7 @@ print(subjects[0])  # indexing starts at 0 and ends at len(obj)-1
 # Mutable --> we can modify the elements in the collection
 subjects[0] = "fastapi"
 print(subjects)
-'''
+
 # typecasting on lists:
 
 subjects = ['1', "mysql", '2', "python", '3', "aptitude"]
@@ -62,7 +61,7 @@ print(subjects[0])
 
 # Strings --> Sequence of Unicode characters, where we use single, double, tiple quotes
 # Strings are indexed, Ordered, Immutable sequence
-name = 'Vuda Deck Hub'' which is beside vmda'
+name = 'Vuda Deck Hub '' which is beside VMRDA'
 # name[13] = 'and'
 # print(name) # TypeError: 'str' object does not support item assignment
 place = "Visakhapatnam""andhra pradesh"
@@ -75,7 +74,7 @@ print(type(bool(place)))
 print(bool(place))
 print(type(float(pin_code)))
 print(float(pin_code))
-print('hello' + name)
+print('Welcome to ' + name)
 
 # Tuples --> It is an Indexed, Ordered, Immutable sequence, we use parenthesis
 # to denote the data..
@@ -95,9 +94,39 @@ data = ("wav1.file", "wav2.file", "wav3.file", "wav.4.file")
 print(type(data))
 print(bool(data))
 print(data)
-data = ('1', '2', '3', '4')
+data = ('1', '', '2', '3', '4',None)
 print(data)
-print(int(data[0]))
-print(float(data[1]))
-print(bool(data[2]))
-print(complex(data[3]))
+print(bool(int(data[0])))
+print(bool(data[1]))
+print(float(data[2]))
+print(complex(float(data[3])))
+print(complex(data[4]))
+print(bool(data[5]))
+
+# Lists Negative indexing:
+
+data = [
+        "melody.mp4",
+        "automation.mp4",
+        "wav1.mp3",
+        "smile.mp4",
+        "aot.mp4",
+        "rainy.mp3",
+        "sunny.mp3",
+        "blackpink.mp4",
+        "breakdown.mp3",
+        "samurai.mp3",
+        "fearless.mp3"
+       ]
+print(data)
+print(len(data))
+print(data[-1])
+print(data[-2])
+print(data[-3])
+print(data[-4])
+
+print(
+    '''
+       End of the program; 
+    '''
+    )
