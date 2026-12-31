@@ -7,7 +7,8 @@ I'm learning Python Full Stack Development and using this repository to save my 
 ## Branches
 
 - **`main`** – Contains my daily learning materials, practice programs, SQL exercises, screenshots, and aptitude practice.
-- **`project/smartcare`** – Contains my SmartCare project.
+- **`develop`** – Contains the integrated SmartCare project development work.
+- **`feature/*`** – Contains individual SmartCare development tasks, such as documentation, database, backend, and frontend.
 
 ## What I'm Learning
 
